@@ -117,3 +117,7 @@ TVGate 是一个装在**安卓电视 / 电视盒子 / 投影仪**上的家庭门
 ---
 
 _"让每一次打开电视，都从一次小小的思考开始。"_
+<img width="2208" height="1280" alt="f395ae344461a07e92ec366318d51aae" src="https://github.com/user-attachments/assets/ffa33e81-54de-45e9-b7a4-cddc0e1687bb" />
+
+<img width="2184" height="1280" alt="27f4bd6cc16832edb788227460b8c867" src="https://github.com/user-attachments/assets/c59e1953-32d4-4f8d-8e3e-33cf71fb6d00" />
+
