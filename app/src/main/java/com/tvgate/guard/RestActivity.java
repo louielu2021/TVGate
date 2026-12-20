@@ -12,7 +12,8 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 /**
- * 护眼休息页：做题超时后显示，替代 device admin 的 lockNow() 硬锁屏。
+ * 护眼休息页：连续答错5次 / 当日看满40分钟时显示，替代 device admin 的 lockNow() 硬锁屏。
+ * 【2026-12-18】做题超时已改为"换一组新题不护眼"，本页不再由超时触发。
  *
  * 【2026-12-09 修复】旧版 lockNow() 在 Android TV 上造成"假关机黑屏"：
  * 屏幕被系统锁死，遥控器电源键唤不醒，家长只能拔电源插头（用户实测）。
@@ -46,39 +47,43 @@ public class RestActivity extends Activity {
         boolean dailyCap = reason != null && reason.contains("今日已看满");
 
         TextView t1 = new TextView(this);
-        // 【2026-12-20】当日到额：大字写明"今天已看满40分钟"，不再是笼统的护眼页。
-        t1.setText(dailyCap ? "今天已看满 " + GateState.DAILY_LIMIT_MIN + " 分钟" : "护眼时间到");
+        // 【2026-12-20】当日到额：大字写明"今天已看满40分钟"；连错护眼写明真实原因，
+        // 不再笼统写"护眼时间到"让用户以为看久了（用户实测反馈：连错5题却看到"看了8分钟"，误导）。
+        t1.setText(dailyCap ? "今天已看满 " + GateState.DAILY_LIMIT_MIN + " 分钟"
+                            : "做错太多，休息一下");
         t1.setTextSize(60);
         t1.setTextColor(0xFFffd166);
         t1.setGravity(Gravity.CENTER);
         root.addView(t1, new LinearLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
-        // 【2026-12-20】用户硬要求：大屏幕大字写出"你已经看了多久"。
-        TextView tWatch = new TextView(this);
-        long watchedMin = (st != null) ? st.getTodayWatchSeconds() / 60 : 0;
-        tWatch.setText("你今天已经看了 " + watchedMin + " 分钟");
-        tWatch.setTextSize(44);
-        tWatch.setTextColor(0xFF8fd3ff);
-        tWatch.setGravity(Gravity.CENTER);
-        tWatch.setPadding(0, 24, 0, 12);
-        root.addView(tWatch, new LinearLayout.LayoutParams(
-            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        // 【2026-12-20 修正】"已看时长"大字只在【当日到额】时显示——那是用户要看的"今天看了多久"。
+        // 连错护眼时绝不显示：否则孩子连错5题（才看8分钟）也弹"你今天已经看了8分钟"，
+        // 被误读成"看8分钟就护眼"，这正是用户投诉的文案误导。
+        if (dailyCap) {
+            TextView tWatch = new TextView(this);
+            long watchedMin = (st != null) ? st.getTodayWatchSeconds() / 60 : 0;
+            tWatch.setText("你今天已经看了 " + watchedMin + " 分钟");
+            tWatch.setTextSize(44);
+            tWatch.setTextColor(0xFF8fd3ff);
+            tWatch.setGravity(Gravity.CENTER);
+            tWatch.setPadding(0, 24, 0, 12);
+            root.addView(tWatch, new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+        }
 
         TextView t2 = new TextView(this);
         String why;
         if (dailyCap) {
             why = "今天的观看时间用完了，明天再看\n着急就找爸爸妈妈放行";
         } else if (reason != null && reason.contains("答错")) {
-            why = "连续答错5次了，先歇一歇眼睛和脑子";
+            why = "连续答错 " + GateState.WRONG_STREAK_LIMIT + " 次了，先歇一歇眼睛和脑子\n"
+                + "休息约 " + GateState.REST_MINUTES + " 分钟自动恢复\n"
+                + "恢复后重新答题就能看 · 着急可找爸爸妈妈放行";
         } else {
-            why = "先休息一下眼睛";
+            why = "先休息一下眼睛\n休息约 " + GateState.REST_MINUTES + " 分钟自动恢复";
         }
-        t2.setText("\n" + why + "\n"
-                 + (dailyCap ? "" : "看看远处的景物，让眼睛歇一歇\n\n"
-                 + "休息约 " + GateState.REST_MINUTES + " 分钟自动恢复\n"
-                 + "恢复后重新答题就能看 · " )
-                 + (dailyCap ? "" : "着急可找爸爸妈妈放行"));
+        t2.setText("\n" + why);
         t2.setTextSize(30);
         t2.setTextColor(0xFFe8eef5);
         t2.setGravity(Gravity.CENTER);
