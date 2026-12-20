@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVGate</string>
+    <string name="acc_desc">门禁守护：检测观影状态并在超时后锁定屏幕</string>
+</resources>

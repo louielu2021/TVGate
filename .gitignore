@@ -1,0 +1,31 @@
+# 编译产物
+build/
+*.apk
+*.dex
+*.class
+*.idsig
+
+# 签名密钥（绝不提交，使用者首次编译自动生成）
+*.keystore
+
+# 本地状态 / 口令 / 日志
+data/state.json
+*.log
+*.out
+*.err
+*.pid
+.tv-ip
+.tv-gate-token
+*-token
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+*.iml
+.gradle/
+local.properties

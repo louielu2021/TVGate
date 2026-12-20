@@ -1,0 +1,4992 @@
+{
+ "source": "questions_math_k12.json（自备，见 docs/QUESTION-BANK.md）",
+ "grade_filter": "kp3.json（自备，见 docs/QUESTION-BANK.md）",
+ "license": "CC BY-NC 4.0 非商用需署名（作者 xiaoyang111222）",
+ "converted_at": "2026-11-28",
+ "note": "答错返回 hints 分级提示，不直接给答案；答对返回完整 explanation；type=fill 填空（UI 数字键盘输入，无选项可猜）/ type=choice 四选一",
+ "count": 155,
+ "fill_count": 108,
+ "choice_count": 47,
+ "calc_count": 55,
+ "word_count": 75,
+ "life_count": 25,
+ "questions": [
+  {
+   "id": "cnm_p275_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "每箱 200 个橘子，运来 5 箱。一共多少个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "997"
+    },
+    {
+     "key": "B",
+     "text": "1000"
+    },
+    {
+     "key": "C",
+     "text": "1002"
+    },
+    {
+     "key": "D",
+     "text": "999"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 1000,
+   "explanation": "200×5＝1000",
+   "hints": [
+    "200×5＝？"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p282_q3",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "900÷3 等于多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "299"
+    },
+    {
+     "key": "B",
+     "text": "300"
+    },
+    {
+     "key": "C",
+     "text": "297"
+    },
+    {
+     "key": "D",
+     "text": "303"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 300,
+   "explanation": "9÷3＝3；末尾两个 0 留下；是 300",
+   "hints": [
+    "9÷3＝？；末尾两个 0 留下；是 ？",
+    "9÷3＝3；末尾两个 0 留下；是 ？",
+    "9÷3＝3；末尾两个 0 留下；是 ？",
+    "9÷3＝？；末尾两个 0 留下；是 ？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p058_q2",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "先算小括号：（8－3）×2 等于多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "12"
+    },
+    {
+     "key": "C",
+     "text": "13"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 10,
+   "explanation": "先算 8－3＝5；再算 5×2＝10",
+   "hints": [
+    "先算 8－3＝？；再算 5×2＝？",
+    "先算 8－3＝5；再算 5×2＝？",
+    "先算 8－3＝？；再算 5×2＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_25",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "每袋糖果 30 颗，分给 5 个小朋友，每人几颗？",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 6,
+   "explanation": "平均分用除法：30÷5＝6（颗）",
+   "hints": [
+    "平均分用除法：30÷5＝？（颗）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p074_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "每盒彩笔 36 元，买 4 盒。一共多少元？",
+   "options": [
+    {
+     "key": "A",
+     "text": "146"
+    },
+    {
+     "key": "B",
+     "text": "142"
+    },
+    {
+     "key": "C",
+     "text": "149"
+    },
+    {
+     "key": "D",
+     "text": "144"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 144,
+   "explanation": "36×4＝144（元）",
+   "hints": [
+    "36×4＝？（元）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p092_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "下午 1 时，用 24 时记时法表示是几时？",
+   "options": [
+    {
+     "key": "A",
+     "text": "13"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "11"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 13,
+   "explanation": "下午时刻加 12；1＋12＝13 时",
+   "hints": [
+    "下午时刻加 12；1＋12＝？ 时",
+    "下午时刻加 12；1＋12＝？ 时"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p075_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "每箱 50 个，6 箱一共多少个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "298"
+    },
+    {
+     "key": "B",
+     "text": "299"
+    },
+    {
+     "key": "C",
+     "text": "300"
+    },
+    {
+     "key": "D",
+     "text": "310"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 300,
+   "explanation": "50×6＝300",
+   "hints": [
+    "50×6＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p225_q1",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "一个角有几条边？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "12"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 2,
+   "explanation": "角有一个顶点和两条边",
+   "hints": [
+    "角有一个顶点和两条边"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p228_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "一个小方块先向右平移 5 格，再向左平移 2 格。和原来的位置比，向右移动了几格？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 3,
+   "explanation": "向右 5 格、向左 2 格；实际向右 5－2＝3 格",
+   "hints": [
+    "向右 5 格、向左 2 格；实际向右 5－2＝？ 格",
+    "向右 5 格、向左 2 格；实际向右 5－2＝？ 格"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p222_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "长方体纸盒的上面是长 5 厘米、宽 3 厘米的长方形。和它相对的下面，长是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 5,
+   "explanation": "相对的面完全一样；下面的长也是 5 厘米",
+   "hints": [
+    "相对的面完全一样；下面的长也是 ？ 厘米",
+    "相对的面完全一样；下面的长也是 ？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p224_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "1 个西瓜和 4 个同样的哈密瓜一样重，1 个哈密瓜又和 2 个香瓜一样重。1 个西瓜和几个香瓜一样重？",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "7"
+    },
+    {
+     "key": "D",
+     "text": "13"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 8,
+   "explanation": "1 个西瓜＝4 个哈密瓜＝4×2 个香瓜；是 8 个香瓜",
+   "hints": [
+    "1 个西瓜＝？ 个哈密瓜＝？×2 个香瓜；是 ？ 个香瓜",
+    "1 个西瓜＝4 个哈密瓜＝4×2 个香瓜；是 ？ 个香瓜",
+    "1 个西瓜＝？ 个哈密瓜＝？×2 个香瓜；是 ？ 个香瓜"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p282_q4",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "每盒 20 支笔，120 支可以装几盒？",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 6,
+   "explanation": "120÷20＝6（盒）",
+   "hints": [
+    "120÷20＝？（盒）"
+   ],
+   "difficulty": "challenge"
+  },
+  {
+   "id": "cnm_p070_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "2 吨是多少千克？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2001"
+    },
+    {
+     "key": "B",
+     "text": "1997"
+    },
+    {
+     "key": "C",
+     "text": "2005"
+    },
+    {
+     "key": "D",
+     "text": "2000"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 2000,
+   "explanation": "2×1000＝2000（千克）",
+   "hints": [
+    "2×1000＝？（千克）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p275_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "每本练习本 40 页，小明买了 6 本，又用掉 50 页。还剩多少页？",
+   "options": [
+    {
+     "key": "A",
+     "text": "200"
+    },
+    {
+     "key": "B",
+     "text": "187"
+    },
+    {
+     "key": "C",
+     "text": "190"
+    },
+    {
+     "key": "D",
+     "text": "188"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 190,
+   "explanation": "先口算 40×6＝240；再算 240－50＝190",
+   "hints": [
+    "先口算 40×6＝？；再算 240－50＝？",
+    "先口算 40×6＝240；再算 240－50＝？",
+    "先口算 40×6＝？；再算 240－50＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_12",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "花盆每排摆 6 盆，摆 4 排，又搬走 5 盆。还剩多少盆？",
+   "options": [
+    {
+     "key": "A",
+     "text": "17"
+    },
+    {
+     "key": "B",
+     "text": "19"
+    },
+    {
+     "key": "C",
+     "text": "18"
+    },
+    {
+     "key": "D",
+     "text": "20"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 19,
+   "explanation": "先算一共摆了多少：6×4＝24（盆）；再算剩下：24－5＝19（盆）",
+   "hints": [
+    "先算一共摆了多少：6×4＝？（盆）；再算剩下：24－5＝？（盆）",
+    "先算一共摆了多少：6×4＝24（盆）；再算剩下：24－5＝？（盆）",
+    "先算一共摆了多少：6×4＝？（盆）；再算剩下：24－5＝？（盆）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p229_q2",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "六边形有几个角？",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "11"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 6,
+   "explanation": "几边形就有几个角；六边形有 6 个角",
+   "hints": [
+    "几边形就有几个角；六边形有 ？ 个角",
+    "几边形就有几个角；六边形有 ？ 个角"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p281_q2",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "一张正方形纸对折 1 次再剪，展开后折痕把纸分成几部分？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "12"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 2,
+   "explanation": "对折 1 次分成 2 部分",
+   "hints": [
+    "对折 1 次分成 ？ 部分"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p069_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "6 千米是多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "6000"
+    },
+    {
+     "key": "B",
+     "text": "5997"
+    },
+    {
+     "key": "C",
+     "text": "6003"
+    },
+    {
+     "key": "D",
+     "text": "6001"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 6000,
+   "explanation": "6×1000＝6000（米）",
+   "hints": [
+    "6×1000＝？（米）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "life_13",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "一根绳子长 20 米，平均剪成 5 段，用去 2 段。还剩多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "11"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "17"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 12,
+   "explanation": "先算每段多长：20÷5＝4（米）；再算 2 段多少：4×2＝8（米）；最后算剩下：20－8＝12（米）",
+   "hints": [
+    "先算每段多长：20÷5＝？（米）；再算 2 段多少：4×2＝？（米）；最后算剩下：20－8＝？（米）",
+    "先算每段多长：20÷5＝4（米）；再算 2 段多少：4×2＝？（米）；最后算剩下：20－8＝？（米）",
+    "先算每段多长：20÷5＝4（米）；再算 2 段多少：4×2＝8（米）；最后算剩下：20－8＝？（米）",
+    "先算每段多长：20÷5＝？（米）；再算 2 段多少：4×2＝？（米）；最后算剩下：20－8＝？（米）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p274_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "从正面看左边一列高 3、右边一列高 1。至少用了几个小正方体？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 4,
+   "explanation": "左边至少 3 个；右边至少 1 个；一共至少 4 个",
+   "hints": [
+    "左边至少 3 个；右边至少 1 个；一共至少 ？ 个",
+    "左边至少 3 个；右边至少 1 个；一共至少 ？ 个",
+    "左边至少 3 个；右边至少 1 个；一共至少 ？ 个"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p068_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "课桌高约 7 分米。7 分米是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "75"
+    },
+    {
+     "key": "B",
+     "text": "70"
+    },
+    {
+     "key": "C",
+     "text": "72"
+    },
+    {
+     "key": "D",
+     "text": "67"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 70,
+   "explanation": "7×10＝70（厘米）",
+   "hints": [
+    "7×10＝？（厘米）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p282_q2",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "60÷3 等于多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "25"
+    },
+    {
+     "key": "B",
+     "text": "18"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "21"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 20,
+   "explanation": "60÷3＝20",
+   "hints": [
+    "60÷3＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p084_q1",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "96 人平均分成 3 组。每组多少人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "34"
+    },
+    {
+     "key": "B",
+     "text": "32"
+    },
+    {
+     "key": "C",
+     "text": "42"
+    },
+    {
+     "key": "D",
+     "text": "35"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 32,
+   "explanation": "平均分用除法：96÷3＝32",
+   "hints": [
+    "平均分用除法：96÷3＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "life_10",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "3 袋大米每袋 25 千克，吃掉 38 千克。还剩多少千克？",
+   "options": [
+    {
+     "key": "A",
+     "text": "40"
+    },
+    {
+     "key": "B",
+     "text": "35"
+    },
+    {
+     "key": "C",
+     "text": "37"
+    },
+    {
+     "key": "D",
+     "text": "39"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 37,
+   "explanation": "先算共有多少：25×3＝75（千克）；再算剩下：75－38＝37（千克）",
+   "hints": [
+    "先算共有多少：25×3＝？（千克）；再算剩下：75－38＝？（千克）",
+    "先算共有多少：25×3＝75（千克）；再算剩下：75－38＝？（千克）",
+    "先算共有多少：25×3＝？（千克）；再算剩下：75－38＝？（千克）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p281_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "把纸对折 2 次（每次都对齐），展开后一共有几条折痕？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "7"
+    },
+    {
+     "key": "D",
+     "text": "12"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 2,
+   "explanation": "对折两次留下 2 条折痕",
+   "hints": [
+    "对折两次留下 ？ 条折痕"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p092_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "下午 3 时，用 24 时记时法表示是几时？",
+   "options": [
+    {
+     "key": "A",
+     "text": "25"
+    },
+    {
+     "key": "B",
+     "text": "13"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "18"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 15,
+   "explanation": "3＋12＝15 时",
+   "hints": [
+    "3＋12＝？ 时"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p083_q4",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "256 本图书平均分给 4 个班。每班多少本？",
+   "options": [
+    {
+     "key": "A",
+     "text": "65"
+    },
+    {
+     "key": "B",
+     "text": "63"
+    },
+    {
+     "key": "C",
+     "text": "64"
+    },
+    {
+     "key": "D",
+     "text": "66"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 64,
+   "explanation": "百位 2 不够除；看前两位 25；256÷4＝64",
+   "hints": [
+    "百位 2 不够除；看前两位 25；256÷4＝？",
+    "百位 2 不够除；看前两位 25；256÷4＝？",
+    "百位 2 不够除；看前两位 25；256÷4＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p084_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "128 人平均坐 4 辆车。每辆坐多少人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "32"
+    },
+    {
+     "key": "B",
+     "text": "35"
+    },
+    {
+     "key": "C",
+     "text": "29"
+    },
+    {
+     "key": "D",
+     "text": "34"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 32,
+   "explanation": "128÷4＝32（人）",
+   "hints": [
+    "128÷4＝？（人）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p090_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "一块地 3 平方米。用平方分米表示是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "300"
+    },
+    {
+     "key": "B",
+     "text": "305"
+    },
+    {
+     "key": "C",
+     "text": "297"
+    },
+    {
+     "key": "D",
+     "text": "303"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 300,
+   "explanation": "3×100＝300",
+   "hints": [
+    "3×100＝？"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "life_20",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "一箱牛奶 12 盒，每盒 3 元。买 2 箱要多少钱？",
+   "options": [
+    {
+     "key": "A",
+     "text": "72"
+    },
+    {
+     "key": "B",
+     "text": "69"
+    },
+    {
+     "key": "C",
+     "text": "77"
+    },
+    {
+     "key": "D",
+     "text": "75"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 72,
+   "explanation": "先算一箱多少钱：12×3＝36（元）；再算两箱：36×2＝72（元）",
+   "hints": [
+    "先算一箱多少钱：12×3＝？（元）；再算两箱：36×2＝？（元）",
+    "先算一箱多少钱：12×3＝36（元）；再算两箱：36×2＝？（元）",
+    "先算一箱多少钱：12×3＝？（元）；再算两箱：36×2＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p076_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "年级用数字 3，座号用两位数 15。年级写在前面、座号写在后面，这个三位数是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "315"
+    },
+    {
+     "key": "B",
+     "text": "317"
+    },
+    {
+     "key": "C",
+     "text": "314"
+    },
+    {
+     "key": "D",
+     "text": "325"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 315,
+   "explanation": "3 和 15 连起来是 315",
+   "hints": [
+    "3 和 15 连起来是 ？"
+   ],
+   "difficulty": "challenge"
+  },
+  {
+   "id": "cnm_p069_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "3 千米是多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3002"
+    },
+    {
+     "key": "B",
+     "text": "2999"
+    },
+    {
+     "key": "C",
+     "text": "3000"
+    },
+    {
+     "key": "D",
+     "text": "3010"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 3000,
+   "explanation": "3×1000＝3000（米）",
+   "hints": [
+    "3×1000＝？（米）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p225_q3",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "一个三角形有几个角？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "13"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 3,
+   "explanation": "三角形有 3 个角；也就有 3 个顶点",
+   "hints": [
+    "三角形有 ？ 个角；也就有 ？ 个顶点",
+    "三角形有 ？ 个角；也就有 ？ 个顶点"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_21",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "衣服原价 100 元，先降价 20 元，又涨价 15 元。现在多少元？",
+   "options": [
+    {
+     "key": "A",
+     "text": "100"
+    },
+    {
+     "key": "B",
+     "text": "97"
+    },
+    {
+     "key": "C",
+     "text": "105"
+    },
+    {
+     "key": "D",
+     "text": "95"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 95,
+   "explanation": "先算降价后：100－20＝80（元）；再算涨价后：80＋15＝95（元）",
+   "hints": [
+    "先算降价后：100－20＝？（元）；再算涨价后：80＋15＝？（元）",
+    "先算降价后：100－20＝80（元）；再算涨价后：80＋15＝？（元）",
+    "先算降价后：100－20＝？（元）；再算涨价后：80＋15＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p075_q3",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "每箱 105 个，4 箱一共多少个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "422"
+    },
+    {
+     "key": "B",
+     "text": "430"
+    },
+    {
+     "key": "C",
+     "text": "420"
+    },
+    {
+     "key": "D",
+     "text": "418"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 420,
+   "explanation": "中间的 0 乘任何数还是 0；105×4＝420",
+   "hints": [
+    "中间的 0 乘任何数还是 0；105×4＝？",
+    "中间的 0 乘任何数还是 0；105×4＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p224_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "1 只鸭和 3 只鸡一样重，1 只鹅和 2 只鸭一样重。1 只鹅和几只鸡一样重？",
+   "options": [
+    {
+     "key": "A",
+     "text": "6"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "11"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 6,
+   "explanation": "1 只鹅＝2 只鸭＝2×3 只鸡；是 6 只鸡",
+   "hints": [
+    "1 只鹅＝？ 只鸭＝？×3 只鸡；是 ？ 只鸡",
+    "1 只鹅＝2 只鸭＝2×3 只鸡；是 ？ 只鸡",
+    "1 只鹅＝？ 只鸭＝？×3 只鸡；是 ？ 只鸡"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_11",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "小明有 24 张邮票，是小红的 3 倍。两人一共多少张？",
+   "options": [
+    {
+     "key": "A",
+     "text": "30"
+    },
+    {
+     "key": "B",
+     "text": "42"
+    },
+    {
+     "key": "C",
+     "text": "32"
+    },
+    {
+     "key": "D",
+     "text": "33"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 32,
+   "explanation": "先算小红的：24÷3＝8（张）；再算两人合计：24＋8＝32（张）",
+   "hints": [
+    "先算小红的：24÷3＝？（张）；再算两人合计：24＋8＝？（张）",
+    "先算小红的：24÷3＝8（张）；再算两人合计：24＋8＝？（张）",
+    "先算小红的：24÷3＝？（张）；再算两人合计：24＋8＝？（张）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p070_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "5 吨是多少千克？",
+   "options": [
+    {
+     "key": "A",
+     "text": "4997"
+    },
+    {
+     "key": "B",
+     "text": "5010"
+    },
+    {
+     "key": "C",
+     "text": "5000"
+    },
+    {
+     "key": "D",
+     "text": "5001"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 5000,
+   "explanation": "5×1000＝5000（千克）",
+   "hints": [
+    "5×1000＝？（千克）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p276_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "每盒彩笔约 19 元，买 5 盒。大约需要多少元？（把 19 看成 20）",
+   "options": [
+    {
+     "key": "A",
+     "text": "97"
+    },
+    {
+     "key": "B",
+     "text": "100"
+    },
+    {
+     "key": "C",
+     "text": "110"
+    },
+    {
+     "key": "D",
+     "text": "98"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 100,
+   "explanation": "20×5＝100",
+   "hints": [
+    "20×5＝？"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p224_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "1 个苹果和 2 个梨一样重，1 个梨重 150 克。1 个苹果重多少克？",
+   "options": [
+    {
+     "key": "A",
+     "text": "303"
+    },
+    {
+     "key": "B",
+     "text": "301"
+    },
+    {
+     "key": "C",
+     "text": "305"
+    },
+    {
+     "key": "D",
+     "text": "300"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 300,
+   "explanation": "苹果和 2 个梨一样重；150×2＝300 克",
+   "hints": [
+    "苹果和 2 个梨一样重；150×2＝？ 克",
+    "苹果和 2 个梨一样重；150×2＝？ 克"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_06",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "电影票每张 25 元，买 3 张，付 100 元。还剩多少钱？",
+   "options": [
+    {
+     "key": "A",
+     "text": "25"
+    },
+    {
+     "key": "B",
+     "text": "26"
+    },
+    {
+     "key": "C",
+     "text": "28"
+    },
+    {
+     "key": "D",
+     "text": "35"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 25,
+   "explanation": "先算 3 张多少钱：25×3＝75（元）；再算剩多少：100－75＝25（元）",
+   "hints": [
+    "先算 3 张多少钱：？×3＝？（元）；再算剩多少：100－75＝？（元）",
+    "先算 3 张多少钱：？×3＝？（元）；再算剩多少：100－75＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p088_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "用同样大的小正方形去量一个长方形，横着摆 2 个，竖着摆 3 行，正好摆满。面积是几个小正方形？",
+   "options": [
+    {
+     "key": "A",
+     "text": "6"
+    },
+    {
+     "key": "B",
+     "text": "16"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 6,
+   "explanation": "2×3＝6（个）",
+   "hints": [
+    "2×3＝？（个）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p279_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "学校到邮局大约 800 米，邮局到超市大约 1 千米。学校经邮局到超市大约多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "1800"
+    },
+    {
+     "key": "B",
+     "text": "1810"
+    },
+    {
+     "key": "C",
+     "text": "1797"
+    },
+    {
+     "key": "D",
+     "text": "1803"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 1800,
+   "explanation": "1 千米＝1000 米；800＋1000＝1800 米",
+   "hints": [
+    "1 千米＝？ 米；800＋1000＝？ 米",
+    "1 千米＝1000 米；800＋1000＝？ 米",
+    "1 千米＝？ 米；800＋1000＝？ 米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p073_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "6 的 3 倍是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "18"
+    },
+    {
+     "key": "B",
+     "text": "28"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "15"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 18,
+   "explanation": "3 倍就是 3 个 6；6×3＝18",
+   "hints": [
+    "3 倍就是 3 个 6；6×3＝？",
+    "3 倍就是 3 个 6；6×3＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p222_q1",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "把一个长方体纸盒沿棱剪开、展平，展开图一共有几个面？",
+   "options": [
+    {
+     "key": "A",
+     "text": "6"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "7"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 6,
+   "explanation": "长方体有 6 个面；展开图也是 6 个面",
+   "hints": [
+    "长方体有 ？ 个面；展开图也是 ？ 个面",
+    "长方体有 ？ 个面；展开图也是 ？ 个面"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p067_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "3 厘米是多少毫米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "30"
+    },
+    {
+     "key": "B",
+     "text": "40"
+    },
+    {
+     "key": "C",
+     "text": "32"
+    },
+    {
+     "key": "D",
+     "text": "33"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 30,
+   "explanation": "1 厘米＝10 毫米；3 厘米＝30 毫米",
+   "hints": [
+    "1 厘米＝？ 毫米；3 厘米＝？ 毫米",
+    "1 厘米＝10 毫米；3 厘米＝？ 毫米",
+    "1 厘米＝？ 毫米；3 厘米＝？ 毫米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p095_q2",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "2 件上衣和 3 条裤子，每件上衣配每条裤子。一共有多少种搭配？",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "16"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 6,
+   "explanation": "2×3＝6（种）",
+   "hints": [
+    "2×3＝？（种）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "life_09",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "一支铅笔 2 元，买 5 支，付 20 元。找回多少钱？",
+   "options": [
+    {
+     "key": "A",
+     "text": "15"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 10,
+   "explanation": "先算 5 支多少钱：2×5＝10（元）；再算找回：20－10＝10（元）",
+   "hints": [
+    "先算 5 支多少钱：2×5＝？（元）；再算找回：20－？＝？（元）",
+    "先算 5 支多少钱：2×5＝？（元）；再算找回：20－？＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p081_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "语文小组 10 人，数学小组 9 人，两个小组都参加的有 4 人。只算一次的话，一共有多少人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "C",
+     "text": "17"
+    },
+    {
+     "key": "D",
+     "text": "13"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 15,
+   "explanation": "10＋9－4＝15；重叠部分不能加两次",
+   "hints": [
+    "10＋9－4＝？；重叠部分不能加两次",
+    "10＋9－4＝？；重叠部分不能加两次"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_22",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "停车场原有 45 辆车，开走 18 辆，又开来 22 辆。现在多少辆？",
+   "options": [
+    {
+     "key": "A",
+     "text": "47"
+    },
+    {
+     "key": "B",
+     "text": "49"
+    },
+    {
+     "key": "C",
+     "text": "54"
+    },
+    {
+     "key": "D",
+     "text": "51"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 49,
+   "explanation": "先算开走后：45－18＝27（辆）；再加上开来的：27＋22＝49（辆）",
+   "hints": [
+    "先算开走后：45－18＝？（辆）；再加上开来的：27＋22＝？（辆）",
+    "先算开走后：45－18＝27（辆）；再加上开来的：27＋22＝？（辆）",
+    "先算开走后：45－18＝？（辆）；再加上开来的：27＋22＝？（辆）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p221_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "下层摆 3 个小正方体，再在其中一个上面放 1 个。一共用了几个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "14"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 4,
+   "explanation": "下层 3 个都能看到或数到；上层再加 1 个；一共 4 个",
+   "hints": [
+    "下层 3 个都能看到或数到；上层再加 1 个；一共 ？ 个",
+    "下层 3 个都能看到或数到；上层再加 1 个；一共 ？ 个",
+    "下层 3 个都能看到或数到；上层再加 1 个；一共 ？ 个"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p077_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "正方形的一条边长 6 厘米。和它相对的另一条边长多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "6"
+    },
+    {
+     "key": "B",
+     "text": "9"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "16"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 6,
+   "explanation": "正方形四条边都相等；对边也是 6 厘米",
+   "hints": [
+    "正方形四条边都相等；对边也是 ？ 厘米",
+    "正方形四条边都相等；对边也是 ？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p275_q2",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "每排 30 个座位，有 4 排。一共有多少个座位？",
+   "options": [
+    {
+     "key": "A",
+     "text": "121"
+    },
+    {
+     "key": "B",
+     "text": "117"
+    },
+    {
+     "key": "C",
+     "text": "120"
+    },
+    {
+     "key": "D",
+     "text": "125"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 120,
+   "explanation": "30×4＝120",
+   "hints": [
+    "30×4＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p223_q3",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "25＋5×4，要先算乘法。结果是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "55"
+    },
+    {
+     "key": "B",
+     "text": "47"
+    },
+    {
+     "key": "C",
+     "text": "45"
+    },
+    {
+     "key": "D",
+     "text": "46"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 45,
+   "explanation": "先算 5×4＝20；再算 25＋20＝45",
+   "hints": [
+    "先算 5×4＝？；再算 25＋20＝？",
+    "先算 5×4＝20；再算 25＋20＝？",
+    "先算 5×4＝？；再算 25＋20＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p285_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "一张年历上，1 月从星期一起排。若 1 日是星期一，1 月 8 日是星期几？（星期一＝1，星期日＝7）",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "11"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 1,
+   "explanation": "每过 7 天星期几重复；8 日也是星期一；记作 1",
+   "hints": [
+    "每过 7 天星期几重复；8 日也是星期一；记作 ？",
+    "每过 7 天星期几重复；8 日也是星期一；记作 ？",
+    "每过 7 天星期几重复；8 日也是星期一；记作 ？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p089_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "边长 6 厘米的正方形，面积是多少平方厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "41"
+    },
+    {
+     "key": "B",
+     "text": "36"
+    },
+    {
+     "key": "C",
+     "text": "37"
+    },
+    {
+     "key": "D",
+     "text": "35"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 36,
+   "explanation": "6×6＝36",
+   "hints": [
+    "6×6＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p275_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "每盒 20 支铅笔，买 3 盒。一共多少支？",
+   "options": [
+    {
+     "key": "A",
+     "text": "70"
+    },
+    {
+     "key": "B",
+     "text": "63"
+    },
+    {
+     "key": "C",
+     "text": "59"
+    },
+    {
+     "key": "D",
+     "text": "60"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 60,
+   "explanation": "20×3＝60；整十数乘一位数；可口算",
+   "hints": [
+    "20×3＝？；整十数乘一位数；可口算",
+    "20×3＝？；整十数乘一位数；可口算",
+    "20×3＝？；整十数乘一位数；可口算"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p089_q4",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "一个长方形的面积是 36 平方厘米，长是 9 厘米。宽是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "14"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 4,
+   "explanation": "宽＝面积÷长：36÷9＝4",
+   "hints": [
+    "宽＝面积÷长：36÷9＝？"
+   ],
+   "difficulty": "challenge"
+  },
+  {
+   "id": "life_14",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "每千克苹果 8 元，买 3 千克，付 50 元。找回多少钱？",
+   "options": [
+    {
+     "key": "A",
+     "text": "26"
+    },
+    {
+     "key": "B",
+     "text": "31"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "27"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 26,
+   "explanation": "先算苹果多少钱：8×3＝24（元）；再算找回：50－24＝26（元）",
+   "hints": [
+    "先算苹果多少钱：8×3＝？（元）；再算找回：50－24＝？（元）",
+    "先算苹果多少钱：8×3＝24（元）；再算找回：50－24＝？（元）",
+    "先算苹果多少钱：8×3＝？（元）；再算找回：50－24＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p092_q3",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "火车 16 时开。16 时是下午几时？",
+   "options": [
+    {
+     "key": "A",
+     "text": "14"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 4,
+   "explanation": "16－12＝4；是下午 4 时",
+   "hints": [
+    "16－12＝？；是下午 ？ 时",
+    "16－12＝？；是下午 ？ 时"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p073_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "8 的 4 倍是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "29"
+    },
+    {
+     "key": "B",
+     "text": "32"
+    },
+    {
+     "key": "C",
+     "text": "30"
+    },
+    {
+     "key": "D",
+     "text": "42"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 32,
+   "explanation": "8×4＝32",
+   "hints": [
+    "8×4＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p059_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "书架上有 40 本，上午借出 12 本，下午又借出 10 本。还剩多少本？",
+   "options": [
+    {
+     "key": "A",
+     "text": "28"
+    },
+    {
+     "key": "B",
+     "text": "21"
+    },
+    {
+     "key": "C",
+     "text": "17"
+    },
+    {
+     "key": "D",
+     "text": "18"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 18,
+   "explanation": "40－12＝28；28－10＝18",
+   "hints": [
+    "40－12＝？；28－10＝？",
+    "40－12＝28；28－10＝？",
+    "40－12＝？；28－10＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_19",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "36 个气球，每 6 个扎一束，后来又买了 2 束。现在共几束？",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "11"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "13"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 8,
+   "explanation": "先算原来几束：36÷6＝6（束）；再加上新买的：6＋2＝8（束）",
+   "hints": [
+    "先算原来几束：36÷6＝？（束）；再加上新买的：6＋2＝？（束）",
+    "先算原来几束：36÷6＝6（束）；再加上新买的：6＋2＝？（束）",
+    "先算原来几束：36÷6＝？（束）；再加上新买的：6＋2＝？（束）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p229_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "五边形有几条边？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 5,
+   "explanation": "几边形就有几条边；五边形有 5 条边",
+   "hints": [
+    "几边形就有几条边；五边形有 ？ 条边",
+    "几边形就有几条边；五边形有 ？ 条边"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p075_q4",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "每箱 102 个苹果，运来 6 箱。一共多少个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "609"
+    },
+    {
+     "key": "B",
+     "text": "615"
+    },
+    {
+     "key": "C",
+     "text": "611"
+    },
+    {
+     "key": "D",
+     "text": "612"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 612,
+   "explanation": "102 十位是 0；102×6＝612",
+   "hints": [
+    "102 十位是 0；102×6＝？",
+    "102 十位是 0；102×6＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_17",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "妈妈买菜花 38 元，买水果花 25 元，付 100 元。找回多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "37"
+    },
+    {
+     "key": "B",
+     "text": "38"
+    },
+    {
+     "key": "C",
+     "text": "40"
+    },
+    {
+     "key": "D",
+     "text": "36"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 37,
+   "explanation": "先算一共花多少：38＋25＝63（元）；再算找回：100－63＝37（元）",
+   "hints": [
+    "先算一共花多少：38＋25＝？（元）；再算找回：100－63＝？（元）",
+    "先算一共花多少：38＋25＝63（元）；再算找回：100－63＝？（元）",
+    "先算一共花多少：38＋25＝？（元）；再算找回：100－63＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p085_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "复式统计表：一班男生 14 人、女生 12 人，二班男生 13 人、女生 15 人。两个班的男生一共多少人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "28"
+    },
+    {
+     "key": "B",
+     "text": "26"
+    },
+    {
+     "key": "C",
+     "text": "37"
+    },
+    {
+     "key": "D",
+     "text": "27"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 27,
+   "explanation": "男生合计：14＋13＝27",
+   "hints": [
+    "男生合计：14＋13＝？"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p056_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "2 千克是多少克？",
+   "options": [
+    {
+     "key": "A",
+     "text": "1999"
+    },
+    {
+     "key": "B",
+     "text": "2001"
+    },
+    {
+     "key": "C",
+     "text": "1998"
+    },
+    {
+     "key": "D",
+     "text": "2000"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 2000,
+   "explanation": "2×1000＝2000（克）",
+   "hints": [
+    "2×1000＝？（克）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p093_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "0.1 元是几角？",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "0"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 1,
+   "explanation": "1 角是 0.1 元；所以 0.1 元是 1 角",
+   "hints": [
+    "？ 角是 0.1 元；所以 0.1 元是 ？ 角",
+    "？ 角是 0.1 元；所以 0.1 元是 ？ 角"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_15",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "教室有 4 排桌子，每排 7 张，又搬来 6 张。一共多少张？",
+   "options": [
+    {
+     "key": "A",
+     "text": "37"
+    },
+    {
+     "key": "B",
+     "text": "36"
+    },
+    {
+     "key": "C",
+     "text": "39"
+    },
+    {
+     "key": "D",
+     "text": "34"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 34,
+   "explanation": "先算原有：4×7＝28（张）；再算现在：28＋6＝34（张）",
+   "hints": [
+    "先算原有：4×7＝？（张）；再算现在：28＋6＝？（张）",
+    "先算原有：4×7＝28（张）；再算现在：28＋6＝？（张）",
+    "先算原有：4×7＝？（张）；再算现在：28＋6＝？（张）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p221_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "小正方体从左到右摆成一排，从正面数出 5 个正方形。这一排有几个小正方体？",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 5,
+   "explanation": "只摆一层、一排时；正面看到几个正方形；就有几个小正方体",
+   "hints": [
+    "只摆一层、一排时；正面看到几个正方形；就有几个小正方体",
+    "只摆一层、一排时；正面看到几个正方形；就有几个小正方体",
+    "只摆一层、一排时；正面看到几个正方形；就有几个小正方体"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_03",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "每盒彩笔 15 元，买 4 盒，付 100 元。应找回多少钱？",
+   "options": [
+    {
+     "key": "A",
+     "text": "40"
+    },
+    {
+     "key": "B",
+     "text": "43"
+    },
+    {
+     "key": "C",
+     "text": "50"
+    },
+    {
+     "key": "D",
+     "text": "45"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 40,
+   "explanation": "先算 4 盒多少钱：15×4＝60（元）；再算找回多少：100－60＝40（元）",
+   "hints": [
+    "先算 4 盒多少钱：15×4＝？（元）；再算找回多少：100－60＝？（元）",
+    "先算 4 盒多少钱：15×4＝60（元）；再算找回多少：100－60＝？（元）",
+    "先算 4 盒多少钱：15×4＝？（元）；再算找回多少：100－60＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p085_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "复式统计表：一班男生 14 人、女生 12 人，二班男生 13 人、女生 15 人。二班比一班多几人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "7"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 2,
+   "explanation": "一班 14＋12＝26 人；二班 13＋15＝28 人；28－26＝2 人",
+   "hints": [
+    "一班 14＋12＝？ 人；二班 13＋15＝？ 人；28－26＝？ 人",
+    "一班 14＋12＝？ 人；二班 13＋15＝？ 人；28－26＝？ 人",
+    "一班 14＋12＝？ 人；二班 13＋15＝？ 人；28－26＝？ 人"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p077_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "长方形长 8 厘米、宽 5 厘米。两条长边一共长多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "18"
+    },
+    {
+     "key": "B",
+     "text": "16"
+    },
+    {
+     "key": "C",
+     "text": "19"
+    },
+    {
+     "key": "D",
+     "text": "17"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 16,
+   "explanation": "长方形对边相等；两条长边都是 8 厘米；8＋8＝16 厘米",
+   "hints": [
+    "长方形对边相等；两条长边都是 8 厘米；8＋8＝？ 厘米",
+    "长方形对边相等；两条长边都是 8 厘米；8＋8＝？ 厘米",
+    "长方形对边相等；两条长边都是 8 厘米；8＋8＝？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p074_q1",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "每盒彩笔 24 元，买 2 盒。一共多少元？",
+   "options": [
+    {
+     "key": "A",
+     "text": "48"
+    },
+    {
+     "key": "B",
+     "text": "53"
+    },
+    {
+     "key": "C",
+     "text": "58"
+    },
+    {
+     "key": "D",
+     "text": "47"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 48,
+   "explanation": "24×2＝48（元）",
+   "hints": [
+    "24×2＝？（元）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p089_q3",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "黑板长 4 米、宽 1 米。面积是多少平方米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "14"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 4,
+   "explanation": "4×1＝4",
+   "hints": [
+    "？×1＝？"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p067_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "一颗钉子长 2 厘米，另一颗长 15 毫米。2 厘米的比 15 毫米的长多少毫米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "10"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "15"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 5,
+   "explanation": "2 厘米＝20 毫米；20－15＝5 毫米",
+   "hints": [
+    "2 厘米＝？ 毫米；20－15＝？ 毫米",
+    "2 厘米＝20 毫米；20－15＝？ 毫米",
+    "2 厘米＝？ 毫米；20－15＝？ 毫米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p067_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "一根小棒长 25 毫米，另一根长 3 厘米。较长的那根比另一根长多少毫米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "10"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 5,
+   "explanation": "3 厘米＝30 毫米；比 25 毫米长 30－25＝5 毫米",
+   "hints": [
+    "3 厘米＝？ 毫米；比 25 毫米长 30－25＝？ 毫米",
+    "3 厘米＝30 毫米；比 25 毫米长 30－25＝？ 毫米",
+    "3 厘米＝？ 毫米；比 25 毫米长 30－25＝？ 毫米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p283_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "用 2 个长 3 厘米、宽 2 厘米的长方形拼成一个更大的长方形（长边对齐）。新长方形的长是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "11"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 6,
+   "explanation": "长边对齐拼；长变成 3＋3＝6 厘米",
+   "hints": [
+    "长边对齐拼；长变成 3＋3＝？ 厘米",
+    "长边对齐拼；长变成 3＋3＝？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p076_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "编码 3205 里，百位上的数字表示座区。座区是几？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 2,
+   "explanation": "3205 的百位是 2",
+   "hints": [
+    "3205 的百位是 ？"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p084_q2",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "75 个苹果，每 5 个装一袋。可以装多少袋？",
+   "options": [
+    {
+     "key": "A",
+     "text": "13"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "C",
+     "text": "25"
+    },
+    {
+     "key": "D",
+     "text": "20"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 15,
+   "explanation": "包含除：75÷5＝15",
+   "hints": [
+    "包含除：75÷5＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "life_05",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "正方形花坛边长 6 米，四周围栏每米 3 元。一共要多少元？",
+   "options": [
+    {
+     "key": "A",
+     "text": "71"
+    },
+    {
+     "key": "B",
+     "text": "82"
+    },
+    {
+     "key": "C",
+     "text": "77"
+    },
+    {
+     "key": "D",
+     "text": "72"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 72,
+   "explanation": "先算正方形周长：6×4＝24（米）；再算总价：24×3＝72（元）",
+   "hints": [
+    "先算正方形周长：6×4＝？（米）；再算总价：24×3＝？（元）",
+    "先算正方形周长：6×4＝24（米）；再算总价：24×3＝？（元）",
+    "先算正方形周长：6×4＝？（米）；再算总价：24×3＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p081_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "语文小组 10 人，其中 4 人两个小组都参加。只参加语文小组的有几人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "11"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 6,
+   "explanation": "重叠的 4 人已经算在 10 人里；只参加语文的是 10－4＝6",
+   "hints": [
+    "重叠的 4 人已经算在 10 人里；只参加语文的是 10－4＝？",
+    "重叠的 4 人已经算在 10 人里；只参加语文的是 10－4＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p067_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "8 厘米是多少毫米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "83"
+    },
+    {
+     "key": "B",
+     "text": "79"
+    },
+    {
+     "key": "C",
+     "text": "80"
+    },
+    {
+     "key": "D",
+     "text": "82"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 80,
+   "explanation": "8×10＝80（毫米）",
+   "hints": [
+    "8×10＝？（毫米）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p056_q4",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "一袋盐 500 克，两袋一共多少克？",
+   "options": [
+    {
+     "key": "A",
+     "text": "1005"
+    },
+    {
+     "key": "B",
+     "text": "1000"
+    },
+    {
+     "key": "C",
+     "text": "997"
+    },
+    {
+     "key": "D",
+     "text": "999"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 1000,
+   "explanation": "500＋500＝1000 克；正好是 1 千克",
+   "hints": [
+    "500＋500＝？ 克；正好是 1 千克",
+    "500＋500＝？ 克；正好是 1 千克"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p229_q4",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "一个多边形有 6 条边。它有几个角？",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "9"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 6,
+   "explanation": "多边形的边数和角数相同；6 条边就有 6 个角",
+   "hints": [
+    "多边形的边数和角数相同；？ 条边就有 ？ 个角",
+    "多边形的边数和角数相同；？ 条边就有 ？ 个角"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_01",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "小明带了 50 元，买书花了 18 元，买文具盒花了 12 元。还剩多少钱？",
+   "options": [
+    {
+     "key": "A",
+     "text": "17"
+    },
+    {
+     "key": "B",
+     "text": "20"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "22"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 20,
+   "explanation": "先算一共花了多少：18＋12＝30（元）；再算剩下多少：50－30＝20（元）",
+   "hints": [
+    "先算一共花了多少：18＋12＝？（元）；再算剩下多少：50－30＝？（元）",
+    "先算一共花了多少：18＋12＝30（元）；再算剩下多少：50－30＝？（元）",
+    "先算一共花了多少：18＋12＝？（元）；再算剩下多少：50－30＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p076_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "学号 25 的十位表示年级，个位表示小组。年级是几？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "7"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 2,
+   "explanation": "25 的十位是 2；表示 2 年级",
+   "hints": [
+    "25 的十位是 ？；表示 ？ 年级",
+    "25 的十位是 ？；表示 ？ 年级"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p083_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "84 支铅笔平均分给 4 个组。每组多少支？",
+   "options": [
+    {
+     "key": "A",
+     "text": "26"
+    },
+    {
+     "key": "B",
+     "text": "23"
+    },
+    {
+     "key": "C",
+     "text": "31"
+    },
+    {
+     "key": "D",
+     "text": "21"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 21,
+   "explanation": "84÷4＝21",
+   "hints": [
+    "84÷4＝？"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p092_q4",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "从今天 22 时到明天 1 时，经过了几小时？",
+   "options": [
+    {
+     "key": "A",
+     "text": "13"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 3,
+   "explanation": "22 时到 24 时是 2 小时；再到 1 时是 1 小时；一共 3 小时",
+   "hints": [
+    "22 时到 24 时是 2 小时；再到 1 时是 1 小时；一共 ？ 小时",
+    "22 时到 24 时是 2 小时；再到 1 时是 1 小时；一共 ？ 小时",
+    "22 时到 24 时是 2 小时；再到 1 时是 1 小时；一共 ？ 小时"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p073_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "红花有 7 朵，黄花的朵数是红花的 5 倍。黄花有多少朵？",
+   "options": [
+    {
+     "key": "A",
+     "text": "35"
+    },
+    {
+     "key": "B",
+     "text": "33"
+    },
+    {
+     "key": "C",
+     "text": "32"
+    },
+    {
+     "key": "D",
+     "text": "37"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 35,
+   "explanation": "7×5＝35（朵）",
+   "hints": [
+    "7×5＝？（朵）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p068_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "5 分米是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "51"
+    },
+    {
+     "key": "B",
+     "text": "60"
+    },
+    {
+     "key": "C",
+     "text": "48"
+    },
+    {
+     "key": "D",
+     "text": "50"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 50,
+   "explanation": "1 分米＝10 厘米；5 分米＝50 厘米",
+   "hints": [
+    "1 分米＝？ 厘米；5 分米＝？ 厘米",
+    "1 分米＝10 厘米；5 分米＝？ 厘米",
+    "1 分米＝？ 厘米；5 分米＝？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p222_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "长方体纸盒相对的面完全一样。6 个面可以分成几对相对的面？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 3,
+   "explanation": "上下一对、前后一对、左右一对；一共 3 对",
+   "hints": [
+    "上下一对、前后一对、左右一对；一共 ？ 对",
+    "上下一对、前后一对、左右一对；一共 ？ 对"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_04",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "长方形花坛长 8 米、宽 5 米，绕它走一圈是多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "31"
+    },
+    {
+     "key": "B",
+     "text": "29"
+    },
+    {
+     "key": "C",
+     "text": "26"
+    },
+    {
+     "key": "D",
+     "text": "23"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 26,
+   "explanation": "先算长加宽：8＋5＝13（米）；再算一圈（两个长两个宽）：13×2＝26（米）",
+   "hints": [
+    "先算长加宽：8＋5＝？（米）；再算一圈（两个长两个宽）：13×2＝？（米）",
+    "先算长加宽：8＋5＝13（米）；再算一圈（两个长两个宽）：13×2＝？（米）",
+    "先算长加宽：8＋5＝？（米）；再算一圈（两个长两个宽）：13×2＝？（米）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p093_q4",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "0.6 米是几分米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "11"
+    },
+    {
+     "key": "B",
+     "text": "9"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 6,
+   "explanation": "0.1 米＝1 分米；0.6 米＝6 分米",
+   "hints": [
+    "0.1 米＝？ 分米；0.6 米＝？ 分米",
+    "0.1 米＝1 分米；0.6 米＝？ 分米",
+    "0.1 米＝？ 分米；0.6 米＝？ 分米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p274_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "从上面看，是 2 行、每行 2 个正方形。这一层至少用了几个小正方体？",
+   "options": [
+    {
+     "key": "A",
+     "text": "6"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 4,
+   "explanation": "2×2＝4；至少 4 个",
+   "hints": [
+    "2×2＝？；至少 ？ 个",
+    "2×2＝？；至少 ？ 个"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p069_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "学校到公园 2 千米，公园再到图书馆还有 500 米。学校到图书馆一共多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2505"
+    },
+    {
+     "key": "B",
+     "text": "2500"
+    },
+    {
+     "key": "C",
+     "text": "2503"
+    },
+    {
+     "key": "D",
+     "text": "2502"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 2500,
+   "explanation": "2 千米＝2000 米；再加 500 米；是 2500 米",
+   "hints": [
+    "2 千米＝？ 米；再加 500 米；是 ？ 米",
+    "2 千米＝2000 米；再加 500 米；是 ？ 米",
+    "2 千米＝2000 米；再加 500 米；是 ？ 米",
+    "2 千米＝？ 米；再加 500 米；是 ？ 米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p068_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "12 分米是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "121"
+    },
+    {
+     "key": "B",
+     "text": "120"
+    },
+    {
+     "key": "C",
+     "text": "122"
+    },
+    {
+     "key": "D",
+     "text": "118"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 120,
+   "explanation": "12×10＝120（厘米）",
+   "hints": [
+    "12×10＝？（厘米）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p277_q2",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "线段甲长 6 厘米，线段乙比甲短 2 厘米。乙长多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 4,
+   "explanation": "6－2＝4",
+   "hints": [
+    "6－2＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p279_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "小明家到公园大约 3 千米，公园再到图书馆大约 2 千米。小明从家经公园到图书馆，大约多少千米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 5,
+   "explanation": "3＋2＝5（千米）",
+   "hints": [
+    "3＋2＝？（千米）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p074_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "每盒 36 元，买 4 盒，付出 200 元。应找回多少元？",
+   "options": [
+    {
+     "key": "A",
+     "text": "53"
+    },
+    {
+     "key": "B",
+     "text": "66"
+    },
+    {
+     "key": "C",
+     "text": "56"
+    },
+    {
+     "key": "D",
+     "text": "58"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 56,
+   "explanation": "一共 36×4＝144 元；找回 200－144＝56 元",
+   "hints": [
+    "一共 36×4＝？ 元；找回 200－144＝？ 元",
+    "一共 36×4＝144 元；找回 200－144＝？ 元",
+    "一共 36×4＝？ 元；找回 200－144＝？ 元"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_18",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "长方形操场长 20 米、宽 15 米，绕操场走一圈是多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "75"
+    },
+    {
+     "key": "B",
+     "text": "72"
+    },
+    {
+     "key": "C",
+     "text": "69"
+    },
+    {
+     "key": "D",
+     "text": "70"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 70,
+   "explanation": "先算长加宽：20＋15＝35（米）；再算一圈：35×2＝70（米）",
+   "hints": [
+    "先算长加宽：20＋15＝？（米）；再算一圈：35×2＝？（米）",
+    "先算长加宽：20＋15＝35（米）；再算一圈：35×2＝？（米）",
+    "先算长加宽：20＋15＝？（米）；再算一圈：35×2＝？（米）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p059_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "书架上有 40 本，上午借出 12 本，下午放回 8 本，傍晚又借出 6 本。现在有多少本？",
+   "options": [
+    {
+     "key": "A",
+     "text": "29"
+    },
+    {
+     "key": "B",
+     "text": "33"
+    },
+    {
+     "key": "C",
+     "text": "35"
+    },
+    {
+     "key": "D",
+     "text": "30"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 30,
+   "explanation": "40－12＝28；28＋8＝36；36－6＝30",
+   "hints": [
+    "40－12＝？；28＋8＝？；36－6＝？",
+    "40－12＝28；28＋8＝？；36－6＝？",
+    "40－12＝28；28＋8＝36；36－6＝？",
+    "40－12＝？；28＋8＝？；36－6＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p090_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "2 平方米是多少平方分米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "200"
+    },
+    {
+     "key": "B",
+     "text": "201"
+    },
+    {
+     "key": "C",
+     "text": "210"
+    },
+    {
+     "key": "D",
+     "text": "203"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 200,
+   "explanation": "1 平方米＝100 平方分米；2 平方米＝200 平方分米",
+   "hints": [
+    "1 平方米＝？ 平方分米；2 平方米＝？ 平方分米",
+    "1 平方米＝100 平方分米；2 平方米＝？ 平方分米",
+    "1 平方米＝？ 平方分米；2 平方米＝？ 平方分米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_07",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "一箱苹果 24 个，平均分给 6 个小朋友，每人几个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "14"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 4,
+   "explanation": "平均分用除法：24÷6＝4（个）",
+   "hints": [
+    "平均分用除法：24÷6＝？（个）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p058_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "8 个同学平均分成 2 组，每组再来 3 人。这时每组有几人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "17"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 7,
+   "explanation": "先分：8÷2＝4；每组再来 3 人；4＋3＝7",
+   "hints": [
+    "先分：8÷2＝？；每组再来 3 人；4＋3＝？",
+    "先分：8÷2＝4；每组再来 3 人；4＋3＝？",
+    "先分：8÷2＝4；每组再来 3 人；4＋3＝？",
+    "先分：8÷2＝？；每组再来 3 人；4＋3＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p277_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "用圆规量得线段甲和乙一样长，甲是 8 厘米。乙是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "13"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 8,
+   "explanation": "一样长；乙也是 8 厘米",
+   "hints": [
+    "一样长；乙也是 ？ 厘米",
+    "一样长；乙也是 ？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p283_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "用 4 个边长 2 厘米的小正方形拼成大正方形。大正方形的周长是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "26"
+    },
+    {
+     "key": "B",
+     "text": "18"
+    },
+    {
+     "key": "C",
+     "text": "16"
+    },
+    {
+     "key": "D",
+     "text": "14"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 16,
+   "explanation": "大正方形边长 4 厘米；周长 4×4＝16 厘米",
+   "hints": [
+    "大正方形边长 4 厘米；周长 4×4＝？ 厘米",
+    "大正方形边长 4 厘米；周长 4×4＝？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p078_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "边长 5 厘米的正方形，周长是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "18"
+    },
+    {
+     "key": "B",
+     "text": "22"
+    },
+    {
+     "key": "C",
+     "text": "21"
+    },
+    {
+     "key": "D",
+     "text": "20"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 20,
+   "explanation": "5×4＝20（厘米）",
+   "hints": [
+    "5×4＝？（厘米）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p085_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "复式统计表：一班男生 14 人、女生 12 人，二班男生 13 人、女生 15 人。二班男生有几人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "11"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "C",
+     "text": "13"
+    },
+    {
+     "key": "D",
+     "text": "18"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 13,
+   "explanation": "二班男生这一格是 13 人",
+   "hints": [
+    "二班男生这一格是 ？ 人"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p280_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "学号 4108 表示四年级 1 班 08 号。座号是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 8,
+   "explanation": "后两位 08 表示座号 8",
+   "hints": [
+    "后两位 08 表示座号 ？"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p068_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "一根绳子长 2 分米，剪去 5 厘米。还剩多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "14"
+    },
+    {
+     "key": "B",
+     "text": "20"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "25"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 15,
+   "explanation": "2 分米＝20 厘米；20－5＝15 厘米",
+   "hints": [
+    "2 分米＝？ 厘米；20－5＝？ 厘米",
+    "2 分米＝20 厘米；20－5＝？ 厘米",
+    "2 分米＝？ 厘米；20－5＝？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p099_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "从家到学校，沿街走 400 米，抄近路走 250 米。近路少走多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "160"
+    },
+    {
+     "key": "B",
+     "text": "150"
+    },
+    {
+     "key": "C",
+     "text": "152"
+    },
+    {
+     "key": "D",
+     "text": "155"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 150,
+   "explanation": "近路更短：400－250＝150 米",
+   "hints": [
+    "近路更短：400－250＝？ 米"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p223_q1",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "只有加减法的算式 36－8＋12，要从左往右算。结果是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "40"
+    },
+    {
+     "key": "B",
+     "text": "45"
+    },
+    {
+     "key": "C",
+     "text": "42"
+    },
+    {
+     "key": "D",
+     "text": "37"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 40,
+   "explanation": "36－8＝28；28＋12＝40",
+   "hints": [
+    "36－8＝？；28＋12＝？",
+    "36－8＝28；28＋12＝？",
+    "36－8＝？；28＋12＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p285_q2",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "某年 2 月有 29 天。这一年 2 月一共有多少天？",
+   "options": [
+    {
+     "key": "A",
+     "text": "26"
+    },
+    {
+     "key": "B",
+     "text": "29"
+    },
+    {
+     "key": "C",
+     "text": "34"
+    },
+    {
+     "key": "D",
+     "text": "27"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 29,
+   "explanation": "闰年 2 月有 29 天",
+   "hints": [
+    "闰年 2 月有 ？ 天"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p095_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "原来有 2 件上衣、3 条裤子。又添了 1 件上衣，每件上衣仍配每条裤子。现在有多少种搭配？",
+   "options": [
+    {
+     "key": "A",
+     "text": "11"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "9"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 9,
+   "explanation": "上衣变成 3 件；3×3＝9（种）",
+   "hints": [
+    "上衣变成 3 件；3×3＝？（种）",
+    "上衣变成 3 件；3×3＝？（种）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p090_q2",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "4 平方分米是多少平方厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "403"
+    },
+    {
+     "key": "B",
+     "text": "398"
+    },
+    {
+     "key": "C",
+     "text": "401"
+    },
+    {
+     "key": "D",
+     "text": "400"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 400,
+   "explanation": "1 平方分米＝100 平方厘米；4 平方分米＝400 平方厘米",
+   "hints": [
+    "1 平方分米＝？ 平方厘米；4 平方分米＝？ 平方厘米",
+    "1 平方分米＝100 平方厘米；4 平方分米＝？ 平方厘米",
+    "1 平方分米＝？ 平方厘米；4 平方分米＝？ 平方厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p223_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "60－36÷4。如果误先算减法，会得到 6。按正确顺序，结果是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "50"
+    },
+    {
+     "key": "B",
+     "text": "51"
+    },
+    {
+     "key": "C",
+     "text": "53"
+    },
+    {
+     "key": "D",
+     "text": "61"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 51,
+   "explanation": "先算 36÷4＝9；再算 60－9＝51",
+   "hints": [
+    "先算 36÷4＝？；再算 60－9＝？",
+    "先算 36÷4＝9；再算 60－9＝？",
+    "先算 36÷4＝？；再算 60－9＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p070_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "卡车载重 4 吨，已经装了 1500 千克。还能再装多少千克？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2502"
+    },
+    {
+     "key": "B",
+     "text": "2500"
+    },
+    {
+     "key": "C",
+     "text": "2499"
+    },
+    {
+     "key": "D",
+     "text": "2503"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 2500,
+   "explanation": "4 吨＝4000 千克；4000－1500＝2500 千克",
+   "hints": [
+    "4 吨＝？ 千克；4000－1500＝？ 千克",
+    "4 吨＝4000 千克；4000－1500＝？ 千克",
+    "4 吨＝？ 千克；4000－1500＝？ 千克"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p095_q3",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "3 种面包和 2 种饮料，每种面包配每种饮料。一共有多少种搭配？",
+   "options": [
+    {
+     "key": "A",
+     "text": "7"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "11"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 6,
+   "explanation": "3×2＝6（种）",
+   "hints": [
+    "3×2＝？（种）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p276_q1",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "每箱大约 30 个苹果，买 4 箱。大约一共多少个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "130"
+    },
+    {
+     "key": "B",
+     "text": "121"
+    },
+    {
+     "key": "C",
+     "text": "119"
+    },
+    {
+     "key": "D",
+     "text": "120"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 120,
+   "explanation": "30×4＝120；估算时用接近的整十数",
+   "hints": [
+    "30×4＝？；估算时用接近的整十数",
+    "30×4＝？；估算时用接近的整十数"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p074_q2",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "每排 13 个座位，有 3 排。一共有多少个座位？",
+   "options": [
+    {
+     "key": "A",
+     "text": "44"
+    },
+    {
+     "key": "B",
+     "text": "42"
+    },
+    {
+     "key": "C",
+     "text": "41"
+    },
+    {
+     "key": "D",
+     "text": "39"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 39,
+   "explanation": "13×3＝39（个）",
+   "hints": [
+    "13×3＝？（个）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p276_q4",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "一袋大米约 28 千克，买 4 袋。估算一共大约多少千克？（把 28 看成 30）",
+   "options": [
+    {
+     "key": "A",
+     "text": "119"
+    },
+    {
+     "key": "B",
+     "text": "123"
+    },
+    {
+     "key": "C",
+     "text": "117"
+    },
+    {
+     "key": "D",
+     "text": "120"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 120,
+   "explanation": "30×4＝120",
+   "hints": [
+    "30×4＝？"
+   ],
+   "difficulty": "challenge"
+  },
+  {
+   "id": "cnm_p279_q2",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "操场一圈大约 200 米。跑 5 圈大约多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "1005"
+    },
+    {
+     "key": "B",
+     "text": "1001"
+    },
+    {
+     "key": "C",
+     "text": "1000"
+    },
+    {
+     "key": "D",
+     "text": "998"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 1000,
+   "explanation": "200×5＝1000 米；也就是大约 1 千米",
+   "hints": [
+    "200×5＝？ 米；也就是大约 1 千米",
+    "200×5＝？ 米；也就是大约 1 千米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p084_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "200 支笔，每盒装 8 支，已经装了 10 盒。还要再装多少盒？",
+   "options": [
+    {
+     "key": "A",
+     "text": "14"
+    },
+    {
+     "key": "B",
+     "text": "25"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "18"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 15,
+   "explanation": "一共 200÷8＝25 盒；还要装 25－10＝15 盒",
+   "hints": [
+    "一共 200÷8＝？ 盒；还要装 25－10＝？ 盒",
+    "一共 200÷8＝25 盒；还要装 25－10＝？ 盒",
+    "一共 200÷8＝？ 盒；还要装 25－10＝？ 盒"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p058_q3",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "先算小括号：（2＋5）×4 等于多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "28"
+    },
+    {
+     "key": "B",
+     "text": "30"
+    },
+    {
+     "key": "C",
+     "text": "33"
+    },
+    {
+     "key": "D",
+     "text": "31"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 28,
+   "explanation": "先算 2＋5＝7；再算 7×4＝28",
+   "hints": [
+    "先算 2＋5＝？；再算 7×4＝？",
+    "先算 2＋5＝7；再算 7×4＝？",
+    "先算 2＋5＝？；再算 7×4＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p090_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "1 平方米的地毯剪去 40 平方分米，还剩多少平方分米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "65"
+    },
+    {
+     "key": "B",
+     "text": "61"
+    },
+    {
+     "key": "C",
+     "text": "60"
+    },
+    {
+     "key": "D",
+     "text": "59"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 60,
+   "explanation": "1 平方米＝100 平方分米；100－40＝60",
+   "hints": [
+    "1 平方米＝？ 平方分米；100－40＝？",
+    "1 平方米＝100 平方分米；100－40＝？",
+    "1 平方米＝？ 平方分米；100－40＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p280_q2",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "学号写成「年级＋班号＋座号」。三年级 2 班 5 号，班号一位、座号两位，这个学号是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3203"
+    },
+    {
+     "key": "B",
+     "text": "3204"
+    },
+    {
+     "key": "C",
+     "text": "3205"
+    },
+    {
+     "key": "D",
+     "text": "3207"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 3205,
+   "explanation": "3、2、05 连起来是 3205",
+   "hints": [
+    "3、2、05 连起来是 ？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "life_08",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "学校到公园 1500 米，已经走了 800 米。还剩多少米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "700"
+    },
+    {
+     "key": "B",
+     "text": "703"
+    },
+    {
+     "key": "C",
+     "text": "705"
+    },
+    {
+     "key": "D",
+     "text": "699"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 700,
+   "explanation": "总路程减去已走的：1500－800＝700（米）",
+   "hints": [
+    "总路程减去已走的：1500－800＝？（米）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p221_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "从正面看，左边一列高 2 个，右边一列高 1 个，两列并排。至少用了几个小正方体？",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "0"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 3,
+   "explanation": "左边至少 2 个；右边至少 1 个；一共至少 3 个",
+   "hints": [
+    "左边至少 2 个；右边至少 1 个；一共至少 ？ 个",
+    "左边至少 2 个；右边至少 1 个；一共至少 ？ 个",
+    "左边至少 2 个；右边至少 1 个；一共至少 ？ 个"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_24",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "一本书 120 页，第一天看 35 页，第二天看 45 页。还剩多少页？",
+   "options": [
+    {
+     "key": "A",
+     "text": "37"
+    },
+    {
+     "key": "B",
+     "text": "40"
+    },
+    {
+     "key": "C",
+     "text": "41"
+    },
+    {
+     "key": "D",
+     "text": "43"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 40,
+   "explanation": "先算两天共看：35＋45＝80（页）；再算剩下：120－80＝40（页）",
+   "hints": [
+    "先算两天共看：35＋45＝？（页）；再算剩下：120－80＝？（页）",
+    "先算两天共看：35＋45＝80（页）；再算剩下：120－80＝？（页）",
+    "先算两天共看：35＋45＝？（页）；再算剩下：120－80＝？（页）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p081_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "语文小组 10 人，数学小组 9 人，两个小组都参加的有 4 人。只参加一个小组的有多少人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "11"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "14"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 11,
+   "explanation": "只参加语文 10－4＝6 人；只参加数学 9－4＝5 人；一共 11 人",
+   "hints": [
+    "只参加语文 10－4＝？ 人；只参加数学 9－4＝？ 人；一共 ？ 人",
+    "只参加语文 10－4＝6 人；只参加数学 9－4＝？ 人；一共 ？ 人",
+    "只参加语文 10－4＝6 人；只参加数学 9－4＝5 人；一共 ？ 人",
+    "只参加语文 10－4＝？ 人；只参加数学 9－4＝？ 人；一共 ？ 人"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p078_q2",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "长 6 厘米、宽 4 厘米的长方形，周长是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "21"
+    },
+    {
+     "key": "B",
+     "text": "23"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "19"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 20,
+   "explanation": "（6＋4）×2＝20（厘米）",
+   "hints": [
+    "（6＋4）×2＝？（厘米）"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p083_q2",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "69 本本子平均分成 3 份。每份多少本？",
+   "options": [
+    {
+     "key": "A",
+     "text": "25"
+    },
+    {
+     "key": "B",
+     "text": "24"
+    },
+    {
+     "key": "C",
+     "text": "33"
+    },
+    {
+     "key": "D",
+     "text": "23"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 23,
+   "explanation": "69÷3＝23",
+   "hints": [
+    "69÷3＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p073_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "红花 6 朵，黄花是红花的 3 倍。黄花比红花多几朵？",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "13"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 12,
+   "explanation": "黄花有 6×3＝18 朵；比红花多 18－6＝12 朵",
+   "hints": [
+    "黄花有 6×3＝？ 朵；比红花多 18－6＝？ 朵",
+    "黄花有 6×3＝18 朵；比红花多 18－6＝？ 朵",
+    "黄花有 6×3＝？ 朵；比红花多 18－6＝？ 朵"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_16",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "一本书每天看 15 页，看了 6 天，还剩 23 页。这本书共多少页？",
+   "options": [
+    {
+     "key": "A",
+     "text": "111"
+    },
+    {
+     "key": "B",
+     "text": "113"
+    },
+    {
+     "key": "C",
+     "text": "115"
+    },
+    {
+     "key": "D",
+     "text": "114"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 113,
+   "explanation": "先算已看：15×6＝90（页）；再加上剩下：90＋23＝113（页）",
+   "hints": [
+    "先算已看：15×6＝？（页）；再加上剩下：90＋23＝？（页）",
+    "先算已看：15×6＝90（页）；再加上剩下：90＋23＝？（页）",
+    "先算已看：15×6＝？（页）；再加上剩下：90＋23＝？（页）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p075_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "每盒 30 支笔，买 4 盒。一共多少支？",
+   "options": [
+    {
+     "key": "A",
+     "text": "120"
+    },
+    {
+     "key": "B",
+     "text": "122"
+    },
+    {
+     "key": "C",
+     "text": "121"
+    },
+    {
+     "key": "D",
+     "text": "130"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 120,
+   "explanation": "30×4＝120；末尾的 0 先留着",
+   "hints": [
+    "30×4＝？；末尾的 0 先留着",
+    "30×4＝？；末尾的 0 先留着"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p280_q4",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "五年级有 3 个班，每班 40 人。若学号用「年级＋班号＋两位座号」，五年级 3 班最后一名的学号是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "5340"
+    },
+    {
+     "key": "B",
+     "text": "5338"
+    },
+    {
+     "key": "C",
+     "text": "5341"
+    },
+    {
+     "key": "D",
+     "text": "5345"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 5340,
+   "explanation": "5、3、40 连起来是 5340",
+   "hints": [
+    "5、3、40 连起来是 ？"
+   ],
+   "difficulty": "challenge"
+  },
+  {
+   "id": "cnm_p059_q3",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "书架上有 40 本，上午借出 12 本，下午放回 8 本。现在有多少本？",
+   "options": [
+    {
+     "key": "A",
+     "text": "34"
+    },
+    {
+     "key": "B",
+     "text": "46"
+    },
+    {
+     "key": "C",
+     "text": "39"
+    },
+    {
+     "key": "D",
+     "text": "36"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 36,
+   "explanation": "40－12＝28；28＋8＝36",
+   "hints": [
+    "40－12＝？；28＋8＝？",
+    "40－12＝28；28＋8＝？",
+    "40－12＝？；28＋8＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p085_q1",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "复式统计表：一班男生 14 人、女生 12 人，二班男生 13 人、女生 15 人。一班女生有几人？",
+   "options": [
+    {
+     "key": "A",
+     "text": "10"
+    },
+    {
+     "key": "B",
+     "text": "14"
+    },
+    {
+     "key": "C",
+     "text": "11"
+    },
+    {
+     "key": "D",
+     "text": "12"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 12,
+   "explanation": "从表里直接看一班女生这一格；是 12 人",
+   "hints": [
+    "从表里直接看一班女生这一格；是 ？ 人",
+    "从表里直接看一班女生这一格；是 ？ 人"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_02",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "一本书 96 页，小明每天看 12 页，看了 5 天。还剩多少页？",
+   "options": [
+    {
+     "key": "A",
+     "text": "35"
+    },
+    {
+     "key": "B",
+     "text": "38"
+    },
+    {
+     "key": "C",
+     "text": "36"
+    },
+    {
+     "key": "D",
+     "text": "46"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 36,
+   "explanation": "先算 5 天看了多少：12×5＝60（页）；再算还剩多少：96－60＝36（页）",
+   "hints": [
+    "先算 5 天看了多少：12×5＝？（页）；再算还剩多少：96－60＝？（页）",
+    "先算 5 天看了多少：12×5＝60（页）；再算还剩多少：96－60＝？（页）",
+    "先算 5 天看了多少：12×5＝？（页）；再算还剩多少：96－60＝？（页）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p089_q1",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "长 8 厘米、宽 5 厘米的长方形，面积是多少平方厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "41"
+    },
+    {
+     "key": "B",
+     "text": "40"
+    },
+    {
+     "key": "C",
+     "text": "37"
+    },
+    {
+     "key": "D",
+     "text": "50"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 40,
+   "explanation": "8×5＝40",
+   "hints": [
+    "8×5＝？"
+   ],
+   "difficulty": "basic"
+  },
+  {
+   "id": "cnm_p282_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "80÷4，可以口算。商是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "20"
+    },
+    {
+     "key": "B",
+     "text": "30"
+    },
+    {
+     "key": "C",
+     "text": "18"
+    },
+    {
+     "key": "D",
+     "text": "22"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 20,
+   "explanation": "8÷4＝2；末尾补 0；80÷4＝20",
+   "hints": [
+    "8÷4＝？；末尾补 0；80÷4＝？",
+    "8÷4＝2；末尾补 0；80÷4＝？",
+    "8÷4＝2；末尾补 0；80÷4＝？",
+    "8÷4＝？；末尾补 0；80÷4＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p083_q1",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "48 支铅笔平均分给 2 个组。每组多少支？",
+   "options": [
+    {
+     "key": "A",
+     "text": "29"
+    },
+    {
+     "key": "B",
+     "text": "22"
+    },
+    {
+     "key": "C",
+     "text": "26"
+    },
+    {
+     "key": "D",
+     "text": "24"
+    }
+   ],
+   "answer": "D",
+   "answer_value": 24,
+   "explanation": "从高位除起；48÷2＝24",
+   "hints": [
+    "从高位除起；48÷2＝？",
+    "从高位除起；48÷2＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p091_q4",
+   "type": "choice",
+   "kind": "word",
+   "prompt": "1 月有 31 天，平年 2 月有 28 天。1 月比平年 2 月多几天？",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "13"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 3,
+   "explanation": "31－28＝3（天）",
+   "hints": [
+    "31－28＝？（天）"
+   ],
+   "difficulty": "challenge"
+  },
+  {
+   "id": "cnm_p101_q3",
+   "type": "fill",
+   "kind": "calc",
+   "prompt": "1 个平角是多少度？",
+   "options": [
+    {
+     "key": "A",
+     "text": "190"
+    },
+    {
+     "key": "B",
+     "text": "180"
+    },
+    {
+     "key": "C",
+     "text": "181"
+    },
+    {
+     "key": "D",
+     "text": "178"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 180,
+   "explanation": "平角的两条边在一条直线上；是 180 度",
+   "hints": [
+    "平角的两条边在一条直线上；是 ？ 度",
+    "平角的两条边在一条直线上；是 ？ 度"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p099_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "从 A 到 B，线段长 6 厘米，另一条曲线长 9 厘米。两点之间最短的是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "16"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "C",
+   "answer_value": 6,
+   "explanation": "两点之间线段最短；所以最短是 6 厘米",
+   "hints": [
+    "两点之间线段最短；所以最短是 ？ 厘米",
+    "两点之间线段最短；所以最短是 ？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "life_23",
+   "type": "fill",
+   "kind": "life",
+   "prompt": "一支笔 5 元，买 4 支送 1 支。小明想得到 5 支，要花多少钱？",
+   "options": [
+    {
+     "key": "A",
+     "text": "30"
+    },
+    {
+     "key": "B",
+     "text": "20"
+    },
+    {
+     "key": "C",
+     "text": "19"
+    },
+    {
+     "key": "D",
+     "text": "17"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 20,
+   "explanation": "买 4 支送 1 支正好 5 支；算 4 支的钱：5×4＝20（元）",
+   "hints": [
+    "买 4 支送 1 支正好 5 支；算 4 支的钱：5×4＝？（元）",
+    "买 4 支送 1 支正好 5 支；算 4 支的钱：5×4＝？（元）"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p056_q3",
+   "type": "choice",
+   "kind": "calc",
+   "prompt": "4 千克是多少克？",
+   "options": [
+    {
+     "key": "A",
+     "text": "4000"
+    },
+    {
+     "key": "B",
+     "text": "3998"
+    },
+    {
+     "key": "C",
+     "text": "4002"
+    },
+    {
+     "key": "D",
+     "text": "4010"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 4000,
+   "explanation": "4×1000＝4000（克）",
+   "hints": [
+    "4×1000＝？（克）"
+   ],
+   "difficulty": "standard"
+  },
+  {
+   "id": "cnm_p059_q1",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "书店运来 25 本，又运来 17 本，卖出 13 本。还剩多少本？",
+   "options": [
+    {
+     "key": "A",
+     "text": "34"
+    },
+    {
+     "key": "B",
+     "text": "29"
+    },
+    {
+     "key": "C",
+     "text": "28"
+    },
+    {
+     "key": "D",
+     "text": "27"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 29,
+   "explanation": "先加再减：25＋17＝42；42－13＝29",
+   "hints": [
+    "先加再减：25＋17＝？；42－13＝？",
+    "先加再减：25＋17＝42；42－13＝？",
+    "先加再减：25＋17＝？；42－13＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p283_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "用 4 个边长 1 厘米的小正方形拼成一个大正方形。大正方形边长多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "0"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 2,
+   "explanation": "每边 2 个小正方形；边长 2 厘米",
+   "hints": [
+    "每边 ？ 个小正方形；边长 ？ 厘米",
+    "每边 ？ 个小正方形；边长 ？ 厘米"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p101_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "一个角是 30 度，另一个角是 100 度。其中的钝角是多少度？",
+   "options": [
+    {
+     "key": "A",
+     "text": "100"
+    },
+    {
+     "key": "B",
+     "text": "105"
+    },
+    {
+     "key": "C",
+     "text": "99"
+    },
+    {
+     "key": "D",
+     "text": "98"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 100,
+   "explanation": "100 度大于直角 90 度、小于平角 180 度；是钝角；30 度是锐角",
+   "hints": [
+    "？ 度大于直角 90 度、小于平角 180 度；是钝角；30 度是锐角",
+    "？ 度大于直角 90 度、小于平角 180 度；是钝角；30 度是锐角",
+    "？ 度大于直角 90 度、小于平角 180 度；是钝角；30 度是锐角"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p223_q2",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "只有乘除法的算式 48÷6×3，要从左往右算。结果是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "24"
+    },
+    {
+     "key": "B",
+     "text": "29"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "34"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 24,
+   "explanation": "48÷6＝8；8×3＝24",
+   "hints": [
+    "48÷6＝？；8×3＝？",
+    "48÷6＝8；8×3＝？",
+    "48÷6＝？；8×3＝？"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p088_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "用同样的小正方形去铺，横着可以放 4 个、竖着 3 行，但右下角缺了 1 个。已经铺了几个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "21"
+    },
+    {
+     "key": "B",
+     "text": "11"
+    },
+    {
+     "key": "C",
+     "text": "13"
+    },
+    {
+     "key": "D",
+     "text": "14"
+    }
+   ],
+   "answer": "B",
+   "answer_value": 11,
+   "explanation": "摆满是 4×3＝12 个；缺 1 个；铺了 11 个",
+   "hints": [
+    "摆满是 4×3＝？ 个；缺 1 个；铺了 ？ 个",
+    "摆满是 4×3＝12 个；缺 1 个；铺了 ？ 个",
+    "摆满是 4×3＝12 个；缺 1 个；铺了 ？ 个",
+    "摆满是 4×3＝？ 个；缺 1 个；铺了 ？ 个"
+   ],
+   "difficulty": "thinking"
+  },
+  {
+   "id": "cnm_p078_q4",
+   "type": "fill",
+   "kind": "word",
+   "prompt": "一个长方形周长是 20 厘米，长是 6 厘米。宽是多少厘米？",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "14"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": "A",
+   "answer_value": 4,
+   "explanation": "长加宽是 20÷2＝10 厘米；宽是 10－6＝4 厘米",
+   "hints": [
+    "长加宽是 20÷2＝？ 厘米；宽是 10－6＝？ 厘米",
+    "长加宽是 20÷2＝10 厘米；宽是 10－6＝？ 厘米",
+    "长加宽是 20÷2＝？ 厘米；宽是 10－6＝？ 厘米"
+   ],
+   "difficulty": "thinking"
+  }
+ ]
+}
